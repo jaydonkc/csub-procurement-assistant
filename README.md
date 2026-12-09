@@ -2,7 +2,7 @@
 
 A standalone, role-aware guided procurement assistant for California State University, Bakersfield.
 
-Developed by the Procure Ducktives team at the 2026 CSU AI Summer Camp. Read the [official Cal Poly DxHub case study](https://dxhub.calpoly.edu/ai-summer-camp-archive/2026-csu-ai-summer-camp-projects/procure-ducktives-csu/) for the team, project background, and technical overview.
+Developed by the Procure Ducktives team at the 2026 CSU AI Summer Camp. Read the [Cal Poly DxHub project write-up](https://dxhub.calpoly.edu/ai-summer-camp-archive/2026-csu-ai-summer-camp-projects/procure-ducktives-csu/) for the team, project background, and technical overview.
 
 The product helps CSUB requesters, vendors, and internal procurement stakeholders navigate CSUBUY/P2P, supplier onboarding, invoice questions, purchasing approvals, contract checks, commodity code guidance, technology review, and related procurement workflows.
 
